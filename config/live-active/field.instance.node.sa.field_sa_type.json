@@ -27,13 +27,13 @@
         "default": {
             "label": "hidden",
             "type": "hidden",
-            "weight": "11",
+            "weight": "12",
             "settings": []
         },
         "teaser": {
             "label": "hidden",
             "type": "hidden",
-            "weight": "7",
+            "weight": "8",
             "settings": []
         }
     }

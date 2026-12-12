@@ -5,7 +5,7 @@
     "bundle": "sa",
     "label": "Date",
     "widget": {
-        "weight": "3",
+        "weight": "4",
         "type": "date_select",
         "module": "date",
         "active": 1,

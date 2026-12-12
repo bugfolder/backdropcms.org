@@ -5,7 +5,7 @@
     "bundle": "sa",
     "label": "CVE ID",
     "widget": {
-        "weight": "12",
+        "weight": "13",
         "type": "link_field",
         "module": "link",
         "active": 0,
@@ -43,14 +43,14 @@
         "default": {
             "label": "inline",
             "type": "link_default",
-            "weight": "4",
+            "weight": "5",
             "settings": [],
             "module": "link"
         },
         "teaser": {
             "label": "inline",
             "type": "link_default",
-            "weight": "5",
+            "weight": "6",
             "settings": [],
             "module": "link"
         }

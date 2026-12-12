@@ -6,7 +6,7 @@
     "deleted": "0",
     "label": "Fixed By",
     "widget": {
-        "weight": "10",
+        "weight": "11",
         "type": "text_textarea",
         "module": "text",
         "active": 1,
@@ -16,20 +16,21 @@
     },
     "settings": {
         "text_processing": "1",
-        "user_register_form": false
+        "user_register_form": false,
+        "allowed_formats": []
     },
     "display": {
         "default": {
             "label": "above",
             "type": "text_default",
-            "weight": "9",
+            "weight": "10",
             "settings": [],
             "module": "text"
         },
         "teaser": {
             "label": "above",
             "type": "hidden",
-            "weight": "9",
+            "weight": "10",
             "settings": []
         }
     },

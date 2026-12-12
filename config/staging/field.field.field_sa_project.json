@@ -1,0 +1,37 @@
+{
+    "_config_name": "field.field.field_sa_project",
+    "field_name": "field_sa_project",
+    "type": "entityreference",
+    "translatable": false,
+    "module": "entityreference",
+    "active": 1,
+    "locked": 0,
+    "cardinality": "1",
+    "deleted": 0,
+    "entity_types": [],
+    "settings": {
+        "target_type": "node",
+        "handler": "base",
+        "handler_settings": {
+            "target_bundles": {
+                "project_layout": "project_layout",
+                "project_module": "project_module",
+                "project_theme": "project_theme"
+            },
+            "sort": {
+                "type": "none"
+            },
+            "behaviors": {
+                "views": {
+                    "status": 0
+                }
+            }
+        }
+    },
+    "storage": {
+        "type": "field_sql_storage",
+        "settings": [],
+        "module": "field_sql_storage",
+        "active": 1
+    }
+}

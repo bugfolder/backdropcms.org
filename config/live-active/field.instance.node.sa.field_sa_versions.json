@@ -6,7 +6,7 @@
     "deleted": "0",
     "label": "Versions affected",
     "widget": {
-        "weight": "6",
+        "weight": "7",
         "type": "text_textarea",
         "module": "text",
         "active": 1,
@@ -23,14 +23,14 @@
         "default": {
             "label": "above",
             "type": "text_default",
-            "weight": "5",
+            "weight": "6",
             "settings": [],
             "module": "text"
         },
         "teaser": {
             "label": "above",
             "type": "text_default",
-            "weight": "6",
+            "weight": "7",
             "settings": [],
             "module": "text"
         }

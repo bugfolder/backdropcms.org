@@ -6,7 +6,7 @@
     "deleted": "0",
     "label": "Description",
     "widget": {
-        "weight": "7",
+        "weight": "8",
         "type": "text_textarea_with_summary",
         "module": "text",
         "active": 1,
@@ -25,14 +25,14 @@
         "default": {
             "label": "above",
             "type": "text_default",
-            "weight": "6",
+            "weight": "7",
             "settings": [],
             "module": "text"
         },
         "teaser": {
             "label": "hidden",
             "type": "text_default",
-            "weight": "3",
+            "weight": "4",
             "settings": [],
             "module": "text"
         }

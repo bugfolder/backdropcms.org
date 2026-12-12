@@ -1,0 +1,49 @@
+{
+    "_config_name": "field.instance.node.sa.field_sa_project",
+    "field_name": "field_sa_project",
+    "entity_type": "node",
+    "bundle": "sa",
+    "label": "Project",
+    "widget": {
+        "weight": "1",
+        "type": "entityreference_autocomplete",
+        "module": "entityreference",
+        "active": 1,
+        "settings": {
+            "match_operator": "CONTAINS",
+            "size": "60",
+            "hide_ids": 1,
+            "path": ""
+        }
+    },
+    "description": "Only provide a project if <code>Type</code> is set to <code>Contrib</code>.",
+    "required": 0,
+    "deleted": 0,
+    "default_value": null,
+    "default_value_function": null,
+    "settings": {
+        "user_register_form": false
+    },
+    "display": {
+        "default": {
+            "label": "inline",
+            "type": "entityreference_label",
+            "weight": "1",
+            "settings": {
+                "bypass_access": 0,
+                "link": 1
+            },
+            "module": "entityreference"
+        },
+        "teaser": {
+            "label": "inline",
+            "type": "entityreference_label",
+            "weight": "1",
+            "settings": {
+                "link": false,
+                "bypass_access": false
+            },
+            "module": "entityreference"
+        }
+    }
+}
