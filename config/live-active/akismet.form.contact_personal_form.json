@@ -1,0 +1,14 @@
+{
+    "_config_name": "akismet.form.contact_personal_form",
+    "form_id": "contact_personal_form",
+    "entity": null,
+    "bundle": null,
+    "mode": "2",
+    "unsure": "discard",
+    "discard": "1",
+    "enabled_fields": [
+        "subject",
+        "message"
+    ],
+    "module": "contact"
+}

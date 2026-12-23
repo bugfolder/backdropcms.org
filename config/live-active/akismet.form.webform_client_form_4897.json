@@ -1,0 +1,17 @@
+{
+    "_config_name": "akismet.form.webform_client_form_4897",
+    "form_id": "webform_client_form_4897",
+    "entity": "webform",
+    "bundle": null,
+    "mode": "2",
+    "unsure": "accept",
+    "discard": "1",
+    "enabled_fields": [
+        "submitted][contact_name",
+        "submitted][contact_email",
+        "submitted][organization_name",
+        "submitted][site_url",
+        "submitted][other_information"
+    ],
+    "module": "webform"
+}

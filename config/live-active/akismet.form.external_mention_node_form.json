@@ -1,0 +1,13 @@
+{
+    "_config_name": "akismet.form.external_mention_node_form",
+    "form_id": "external_mention_node_form",
+    "entity": "node",
+    "bundle": "external_mention",
+    "mode": "2",
+    "unsure": "moderate",
+    "discard": "1",
+    "enabled_fields": [
+        "title"
+    ],
+    "module": "node"
+}

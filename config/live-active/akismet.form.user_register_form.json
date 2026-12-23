@@ -1,0 +1,18 @@
+{
+    "_config_name": "akismet.form.user_register_form",
+    "form_id": "user_register_form",
+    "entity": "user",
+    "bundle": "user",
+    "mode": "2",
+    "unsure": "accept",
+    "discard": "1",
+    "enabled_fields": [
+        "field_bio",
+        "field_contributions_other",
+        "field_expertise",
+        "field_industries",
+        "field_interest",
+        "field_irc"
+    ],
+    "module": "user"
+}

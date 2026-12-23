@@ -1,0 +1,18 @@
+{
+    "_config_name": "akismet.form.showcase_node_form",
+    "form_id": "showcase_node_form",
+    "entity": "node",
+    "bundle": "showcase",
+    "mode": "2",
+    "unsure": "moderate",
+    "discard": "1",
+    "enabled_fields": [
+        "title",
+        "body",
+        "field_blurb",
+        "field_bullets",
+        "field_pullquote",
+        "field_why_backdrop"
+    ],
+    "module": "node"
+}
