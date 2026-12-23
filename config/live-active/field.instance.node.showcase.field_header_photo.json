@@ -3,7 +3,7 @@
     "field_name": "field_header_photo",
     "entity_type": "node",
     "bundle": "showcase",
-    "label": "Please add a large photograph that that sets the appropriate mood",
+    "label": "Please add a large photograph (not a screenshot) that that sets the appropriate mood",
     "widget": {
         "weight": "6",
         "type": "image_image",
@@ -12,10 +12,12 @@
         "settings": {
             "progress_indicator": "throbber",
             "browser_view": "image_library",
-            "preview_image_style": "header_preview"
+            "preview_image_style": "header_preview",
+            "inline_fields_option": "0",
+            "inline_fields": []
         }
     },
-    "description": "No screenshots here please. Recommended size is 1500px by 500px.",
+    "description": "Recommended size is 1500px by 500px.",
     "required": 0,
     "deleted": 0,
     "default_value": null,
@@ -27,11 +29,11 @@
         "max_dimensions": "3000x3000",
         "min_dimensions": "",
         "alt_field": 0,
+        "alt_field_required": 0,
         "title_field": 0,
         "orientate": 0,
         "default_image": "",
-        "user_register_form": false,
-        "alt_field_required": 0
+        "user_register_form": false
     },
     "display": {
         "default": {
